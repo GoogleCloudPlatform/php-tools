@@ -27,7 +27,6 @@
         "src/Utils/Flex/flex_exec",
         "src/Utils/WordPress/wp-gae",
         "scripts/dump_credentials.php",
-        "scripts/install_test_deps.sh",
         "scripts/php-tools"
     ],
     "autoload": {
